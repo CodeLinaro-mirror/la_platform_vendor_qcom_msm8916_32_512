@@ -118,3 +118,16 @@ persist.sys.usb.config=diag,serial_smd,rmnet_bam,adb
 persist.debug.wfd.enable=1
 #propery to enable VDS WFD solution
 persist.hwc.enable_vds=1
+
+#enable low_ram property on low-tier devices
+ro.config.low_ram=true
+
+#disable atlas service on low-tier devices
+config.disable_atlas=true
+
+swe.tile.width=128
+swe.tile.height=128
+swe.tile.maxtile=128
+
+#reduce background apps limit to 16 on low-tier devices
+ro.sys.fw.bg_apps_limit=16
