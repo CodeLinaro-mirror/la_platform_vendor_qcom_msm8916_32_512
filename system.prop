@@ -130,3 +130,4 @@ ro.sys.fw.bg_apps_limit=16
 swe.tile.width=128
 swe.tile.height=128
 swe.tile.maxtile=128
+ro.config.pppoe_enable=1
