@@ -130,3 +130,6 @@ ro.sys.fw.bg_apps_limit=16
 swe.tile.width=128
 swe.tile.height=128
 swe.tile.maxtile=128
+
+#property to enable narrow search range for video encoding
+vidc.enc.narrow.searchrange=1
