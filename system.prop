@@ -129,3 +129,6 @@ swe.tile.maxtile=128
 
 #reduce background apps limit to 16 on low-tier devices
 ro.sys.fw.bg_apps_limit=16
+
+#property to enable narrow search range for video encoding
+vidc.enc.narrow.searchrange=1
