@@ -134,3 +134,6 @@ swe.tile.width=128
 swe.tile.height=128
 swe.tile.maxtile=128
 ro.config.pppoe_enable=1
+
+#property to enable narrow search range for video encoding
+vidc.enc.narrow.searchrange=1
